@@ -2,7 +2,7 @@
 layout: post
 title: "AI broke the producer-consumer equilibrium"
 categories: blog
-description: AI made it cheap to produce work and left the cost of reviewing it where it was. Some principles for restoring the balance.
+description: My thoughts on how AI broke the balance between the people who produce work and the people who review it, and how we can restore it.
 tags:
 - blog
 - ai
