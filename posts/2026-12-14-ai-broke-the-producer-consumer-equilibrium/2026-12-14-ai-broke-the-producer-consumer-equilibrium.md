@@ -30,7 +30,7 @@ People have always been able to produce large quantities of small artefacts, lik
 
 Larger bodies of work were few and far between. Producing a 3,000-line pull request or a 20,000-word technical document required a huge time commitment, which acted as a natural filter for what was worth focusing on and what earned the author the legitimacy of asking other people to invest their time in reviewing it.
 
-This precious equilibrium was never really designed. It was a side effect of how long things took.
+But this precious equilibrium was never really designed. It was a side effect of how long things took.
 
 ## The equilibrium is gone
 
