@@ -40,7 +40,9 @@ Used incorrectly, this superpower can lead to people producing large quantities 
 
 But brain cycles are finite, so past a certain point, reviewers start offloading their job to agents too, and you're left with AI reviewing AI with no human really in the loop, and people demoted to burned-out, clueless meat proxies that are just rubber-stamping each other's agents.
 
-Robots have broken the producer-consumer equilibrium, and I think humans must put in the work to restore it. For a lot of teams, doing it successfully may be the difference between thriving in the AI age and getting eaten by the slop.
+Bryan Cantrill describes these dangers much better than I can in [Oxide's guidelines for using LLMs](https://rfd.shared.oxide.computer/rfd/0576#_llms_as_writers), which I highly recommend reading.
+
+LLMs have broken the producer-consumer equilibrium, and I think humans must put in the work to restore it. For a lot of teams, doing it successfully may be the difference between thriving in the AI age and getting eaten by the slop.
 
 So how do you do that?
 
@@ -80,7 +82,7 @@ If you can't, you're not ready to share it.
 
 Whether you've hand-crafted every single word or used a swarm of agents to do it, the output is yours and you're the one responsible and accountable for it.
 
-This is why I heavily dislike the idea of treating your agents as a team of interns or juniors. Some people go as far as anthropomorphising them, giving them names, roles and avatars. This creates the illusion that the accountability is shared. It isn't.
+This is why I don't think of my agents as a team of interns or juniors. I don't anthropomorphise them by giving them names, roles and avatars, as I find it creates the illusion that the accountability is shared. It isn't.
 
 Agents are tools. Incredibly powerful ones, but tools all the same. They're closer to a hammer or a wrench than to a colleague. They help you produce your work, but it's still your work.
 
